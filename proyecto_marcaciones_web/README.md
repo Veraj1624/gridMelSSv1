@@ -57,6 +57,5 @@ streamlit run app.py
 
 4. Se abrirá automáticamente en tu navegador en `http://localhost:8501`.
 
-## Autor
-XDDDDDD
+
 
